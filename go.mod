@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/httpaux instead.
 module github.com/xmidt-org/httpaux
 
 go 1.24

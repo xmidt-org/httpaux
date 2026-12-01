@@ -1,9 +1,12 @@
 # httpaux
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/httpaux](https://github.com/rdkcentral/httpaux).
+> Please open issues and pull requests there.
+
 The missing functionality from `net/http`
 
-[![Build Status](https://github.com/xmidt-org/httpaux/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/httpaux/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/httpaux/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/httpaux?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/httpaux/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/httpaux.svg)](https://github.com/xmidt-org/httpaux/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/httpaux)](https://pkg.go.dev/github.com/xmidt-org/httpaux)
